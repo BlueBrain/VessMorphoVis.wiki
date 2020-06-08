@@ -11,7 +11,7 @@
 - [Navigation](#navigation)
 
 # Rationale 
-To make it accessible to scientists with minimal programming knowledge or even with no programming experience at all, the core functionality of _VessMorphoVis_ is exposed to users via friendly graphical user interface to allow them to navigate and adjust the parameters of the different toolboxes. This page provides a detailed guide to use _VessMorphoVis_ from its GUI. 
+To make it accessible to scientists with minimal programming knowledge or even with no programming experience at all, the core functionality of _VessMorphoVis_ is exposed to users via friendly graphical user interface to allow them to navigate and adjust the parameters of the different toolboxes. This page provides a detailed guide to use _VessMorphoVis_ from the GUI of Blender. 
 
 # Landing 
 After loading it from the [Add-ons](https://docs.blender.org/manual/fi/dev/editors/preferences/addons.html?highlight=addons) manager of Blender, _VessMorphoVis_ should appear as a new tab on the left side of Blender 2.7X and on the right side in Blender 2.8X. In Blender 2.8X, you can show/hide this tab by clicking on the __N__ key.
