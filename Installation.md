@@ -67,7 +67,7 @@ cd VALID_DIRECTORY/blender-bluebrain
 	<img src="images/installation/script/preferences.png" width=600>
 </p>
 
-7. Go to the __Add-ons__ panel and load _VessMorphoVis_ from the list by checking the box: __3D View: VessMorphoVis__.
+7. Go to the __Add-ons__ panel and load _VessMorphoVis_ from the list by checking the box: __System: VessMorphoVis__.
 <p align="center">
 	<img src="images/installation/script/add-ons.png" width=600>
 </p>
