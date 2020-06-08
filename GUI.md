@@ -23,7 +23,7 @@ After loading it from the [Add-ons](https://docs.blender.org/manual/fi/dev/edito
 When the user clicks on this tab, the following panels will appear.
 
 <p align="center">
-	<img src="images/modules/panels/input-panel-open.jpeg" width="400">
+	<img src="images/modules/panels/input_output_panel.jpeg" width="350">
 </p> 
 
 In the current version of _VessMorphoVis_, this panel contains seven sections:
