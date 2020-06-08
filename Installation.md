@@ -14,7 +14,7 @@ To run the installation script, the following tools must be installed on your sy
 
 # Installation Procedure 
 
-_NeuroMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
+_VessMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
 1. Download the [setup.py](https://raw.githubusercontent.com/BlueBrain/VessMorphoVis/master/setup.py) script. 
 
@@ -54,7 +54,7 @@ Users can select the version of Blender using the ```--blender-version``` option
 
 4. Once done, change directory to this ```VALID_DIRECTORY``` as follows 
 ```bash
-cd VALID_DIRECTORY/blender-neuromorphovis 
+cd VALID_DIRECTORY/blender-bluebrain 
 ```
 
 5. Run Blender from the terminal 
@@ -67,14 +67,14 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 	<img src="images/installation/script/preferences.png" width=600>
 </p>
 
-7. Go to the __Add-ons__ panel and load _NeuroMorphoVis_ from the list by checking the box: __3D View: NeuroMorphoVis__.
+7. Go to the __Add-ons__ panel and load _VessMorphoVis_ from the list by checking the box: __3D View: VessMorphoVis__.
 <p align="center">
 	<img src="images/installation/script/add-ons.png" width=600>
 </p>
 
 8. Once loaded without errors, close the __Blender Pereferences__ window. 
 
-9. If you click __N__, _NeuroMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 or earlier, this panel will appear on the left side of Blender. 
+9. If you click __N__, _VessMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 or earlier, this panel will appear on the left side of Blender. 
 <p align="center">
 	<img src="images/installation/script/loading.png" width=350>
 </p>
@@ -83,8 +83,6 @@ cd VALID_DIRECTORY/blender-neuromorphovis
 # Sample Morphologies 
 
 To test the package, a set of sample morphology files (in VMV , SWCand H5 formats) are available upon request from the Blue Brain Project. SWC morphologies are available from the brain vasculature [(BraVA) database] (http://cng.gmu.edu/brava/home.php?s=1&name_browser=false).
-
-> __Note__ NeuroMorphoVis is mainly used to visuailze __neuronal morphologies__. Although it can be used to visualize astrocytes, the results might be incomplete.  
 
 # Navigation 
 
