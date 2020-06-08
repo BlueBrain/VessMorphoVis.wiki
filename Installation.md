@@ -82,7 +82,7 @@ cd VALID_DIRECTORY/blender-bluebrain
 
 # Sample Morphologies 
 
-To test the package, a set of sample morphology files (in VMV , SWCand H5 formats) are available upon request from the Blue Brain Project. SWC morphologies are available from the brain vasculature [(BraVA) database] (http://cng.gmu.edu/brava/home.php?s=1&name_browser=false).
+To test the package, a set of sample morphology files (in VMV , SWCand H5 formats) are available upon request from the Blue Brain Project. SWC morphologies are available from the brain vasculature [(BraVA) database](http://cng.gmu.edu/brava/home.php?s=1&name_browser=false).
 
 # Navigation 
 
