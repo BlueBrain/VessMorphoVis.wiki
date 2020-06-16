@@ -10,23 +10,17 @@ When all the meshing parameters are set, a neuronal mesh can be reconstructed by
 
 ## User Interface 
 <p align="center">
-  <img src="images/panels/mesh-panel.png" width=800>
+  <img src="images/panels/mesh_reconstruction.jpeg" width=800>
 </p>
 
 <p align="center">
-  <img src="images/panels/mesh-panel-open.png" width=400>
+  <img src="images/panels/mesh_reconstruction_panel.jpeg" width=400>
 </p>
 
 # Reconstruction Methods
 The current version of _VessMorphoVis_ implements the following meshing algorithms: 
 1. Piecewise Watertight Meshing
 2. MetaBalls Meshing   
-
-<p align="center">
-  <img src="images/panels/meshes/meshing_comparison.jpeg" width=800><br \>
-  <figcaption><center> A side-by-side comparison between the meshing techniques implemented in NeuroMorphoVis. From left to right: piecewise watertight meshing, skinning-based meshing, union-operator-based meshing and meta-balls meshing. Notice the differences at the branching points and along the soma connection with the branches.  
-  </figcaption>
-</p>
 
 ## Piecewise Watertight Meshing
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.
