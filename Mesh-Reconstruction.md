@@ -99,7 +99,7 @@ Before rendering the reconstructed mesh into an image, the three-dimensional bou
 
 
 ## Camera View 
-Users can render the following camera views of the morphology:
+Users can render the following camera views of the mesh:
 
 + Front 
 + Side 
@@ -122,7 +122,7 @@ _VessMorphoVis_ can render __360__ sequences for the reconstructed vascular mesh
 <p align="center">
   <img src="images/meshes/360.gif" width=400><br />
   <figcaption><center>
-  A 360 sequence of a pyramidal neuron mesh.
+  A 360 sequence of a reconstructed vascular mesh.
   </figcaption>
 </p>
 
@@ -156,10 +156,9 @@ The exported meshes will be generated in the _meshes_ directory underneath the o
 
 ## References 
 
+1. __Abdellah et al.__ "Interactive visualization and analysis of morphological skeletons of brain vasculature networks with VessMorphoVis." Bioinformatics (2020): In press.
 
-1. __Abdellah et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
-
-2. __Abdellah et al.__ "Interactive visualization and analysis of morphological skeletons of brain vasculature networks with VessMorphoVis." Bioinformatics (2020): In press.
+2. __Abdellah et al.__ "NeuroMorphoVis: a collaborative framework for analysis and visualization of neuronal morphology skeletons reconstructed from microscopy stacks." Bioinformatics 34.13 (2018): i574-i582.
 
 3. __Abdellah et al.__ "Reconstruction and visualization of large-scale volumetric models of neocortical circuits for physically-plausible in silico optical studies." BMC bioinformatics 18.10 (2017): 402.
 
