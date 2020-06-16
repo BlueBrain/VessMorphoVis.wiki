@@ -17,13 +17,13 @@ To make it accessible to scientists with minimal programming knowledge or even w
 After loading it from the [Add-ons](https://docs.blender.org/manual/fi/dev/editors/preferences/addons.html?highlight=addons) manager of Blender, _VessMorphoVis_ should appear as a new tab on the left side of Blender 2.7X and on the right side in Blender 2.8X. In Blender 2.8X, you can show/hide this tab by clicking on the __N__ key.
 
 <p align="center">
-	<img src="images/modules/panels/loading-nmv-with-n-key-low.jpeg" width="800">
+	<img src="images/panels/loading-nmv-with-n-key-low.jpeg" width="800">
 </p>
 
 When the user clicks on this tab, the following panels will appear.
 
 <p align="center">
-	<img src="images/modules/panels/input_output_panel.jpeg" width="350">
+	<img src="images/panels/input_output_panel.jpeg" width="350">
 </p> 
 
 In the current version of _VessMorphoVis_, this panel contains seven sections:
@@ -44,11 +44,11 @@ After selecting the input morphology as shown in the previous section, the users
 ## Input / Output 
 
 <p align="center">
-	<img src="images/modules/panels/input_output.jpeg" width="800">
+	<img src="images/panels/input_output.jpeg" width="800">
 </p> 
 
 <p align="center">
-	<img src="images/modules/panels/input_output_panel.jpeg" width="350">
+	<img src="images/panels/input_output_panel.jpeg" width="350">
 </p> 
 
 ## Morphology Analysis 
@@ -56,11 +56,11 @@ After selecting the input morphology as shown in the previous section, the users
 The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology Analysis_ tab. This [guide](https://github.com/BlueBrain/VessMorphoVis/wiki/Morphology-Analysis) explains how to use this toolbox to analyze the morphology skeleton.      
 
 <p align="center">
-	<img src="images/modules/panels/morphology_analysis.jpeg" width="800">
+	<img src="images/panels/morphology_analysis.jpeg" width="800">
 </p> 
 
 <p align="center">
-	<img src="images/modules/panels/morphology_analysis_panel.jpeg" width="350">
+	<img src="images/panels/morphology_analysis_panel.jpeg" width="350">
 </p> 
 
 ## Morphology Reconstruction 
@@ -68,11 +68,11 @@ The _Morphology Analysis_ toolbox can be loaded by clicking on the _Morphology A
 The _Morphology Reconstruction_ toolbox can be loaded by clicking on the _Morphology Toolbox_ tab. This [guide](https://github.com/BlueBrain/VessMorphoVis/wiki/Morphology-Reconstruction) explains how to use this toolbox to create and sketch three-dimensional models of the morphology.
 
 <p align="center">
-	<img src="images/modules/panels/morphology_reconstruction.jpeg" width="800">
+	<img src="images/panels/morphology_reconstruction.jpeg" width="800">
 </p> 
 
 <p align="center">
-	<img src="images/modules/panels/morphology_reconstruction_panel.jpeg" width="350">
+	<img src="images/panels/morphology_reconstruction_panel.jpeg" width="350">
 </p> 
 
 ## Mesh Reconstruction  
@@ -80,22 +80,22 @@ The _Morphology Reconstruction_ toolbox can be loaded by clicking on the _Morpho
 The _Mesh Reconstruction_ toolbox can be loaded by clicking on the _Mesh Toolbox_ tab. This [guide](https://github.com/BlueBrain/VessMorphoVis/wiki/Mesh-Reconstruction) explains how to use this toolbox to create polygonal mesh models of the vascular skeleton.
 
 <p align="center">
-	<img src="images/modules/panels/mesh_reconstruction.jpeg" width="800">
+	<img src="images/panels/mesh_reconstruction.jpeg" width="800">
 </p> 
 
 <p align="center">
-	<img src="images/modules/panels/mesh_reconstruction_panel.jpeg" width="350">
+	<img src="images/panels/mesh_reconstruction_panel.jpeg" width="350">
 </p> 
 
 ## About 
 If you would like to update _VessMorphoVis_, you can open this tab and clock on the __Update__ button, which will pull the latest version of the tool and restarts your Blender application. Note that [Git](https://git-scm.com/) must be installed on the system to successfully pull the latest release from the repository.  
 
 <p align="center">
-	<img src="images/modules/panels/about.jpeg" width="800">
+	<img src="images/panels/about.jpeg" width="800">
 </p> 
 
 <p align="center">
-	<img src="images/modules/panels/about_panel.jpeg" width="350">
+	<img src="images/panels/about_panel.jpeg" width="350">
 </p> 
 
 --- 

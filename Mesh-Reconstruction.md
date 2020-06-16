@@ -10,11 +10,11 @@ When all the meshing parameters are set, a neuronal mesh can be reconstructed by
 
 ## User Interface 
 <p align="center">
-  <img src="images/modules/panels/mesh-panel.png" width=800>
+  <img src="images/panels//mesh-panel.png" width=800>
 </p>
 
 <p align="center">
-  <img src="images/modules/panels/mesh-panel-open.png" width=400>
+  <img src="images/panels//mesh-panel-open.png" width=400>
 </p>
 
 # Reconstruction Methods
@@ -23,7 +23,7 @@ The current version of _VessMorphoVis_ implements the following meshing algorith
 2. MetaBalls Meshing   
 
 <p align="center">
-  <img src="images/modules/meshes/meshing_comparison.jpeg" width=800><br \>
+  <img src="images/panels/meshes/meshing_comparison.jpeg" width=800><br \>
   <figcaption><center> A side-by-side comparison between the meshing techniques implemented in NeuroMorphoVis. From left to right: piecewise watertight meshing, skinning-based meshing, union-operator-based meshing and meta-balls meshing. Notice the differences at the branching points and along the soma connection with the branches.  
   </figcaption>
 </p>
@@ -32,7 +32,7 @@ The current version of _VessMorphoVis_ implements the following meshing algorith
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.
 
 <p align="center">
-  <img src="images/modules/meshes/piecewise-meshing.jpeg" width=600>
+  <img src="images/panels/meshes/piecewise-meshing.jpeg" width=600>
   <br \>
   <figcaption><center>A vascular mesh created with the piecewise-watertight-based meshing algorithm.</figcaption>
 </p>
@@ -43,7 +43,7 @@ The fundamental feature that makes meta objects significant is their ability to 
 This algorithm is capable of handling highly complex branching scenarios avoiding to create intersecting geometry that is common in other meshing algorithms, for example skinning with skin modifiers. In this algorithm, we build a meta object of the neuron morphology using meta balls and convert it to a mesh in the final stage. The resulting mesh is guaranteed to be two-manifold, but it might contain self intersections based on the meta resolution used to convert the meta object into a mesh.
 
 <p align="center">
-  <img src="images/modules/meshes/meta-balls-meshing.jpeg" width=600>
+  <img src="images/panels/meshes/meta-balls-meshing.jpeg" width=600>
   <br \>
   <figcaption><center>A vascular mesh created with the meta-balls-based meshing algorithm.</figcaption>
 </p>
@@ -59,8 +59,8 @@ MESHING_TECHNIQUE=meta-balls
 Normally, meshes created with the __MetaBalls__ algorithm have high polygon counts and bumpy effects. Therefore, it is advisable to use the tessellation option to reduce the number of polygons in the final mesh and remove these bumps. This is shown in the following comparison.
 
 <p align="center">
-  <img src="images/modules/meshes/meta_original.jpeg" width=700>
-  <img src="images/modules/meshes/meta_simplified.jpeg" width=700><br />
+  <img src="images/meshes/meta_original.jpeg" width=700>
+  <img src="images/meshes/meta_simplified.jpeg" width=700><br />
   <figcaption><center>A mesh reconstructed with the MetaBalls algorithm (top) is decimated with a tessellation factor of 0.1 to reduce the number of polygons in the mesh and remove the bumpy artifacts (bottom).
   </figcaption>
 </p>
@@ -70,7 +70,7 @@ Normally, meshes created with the __MetaBalls__ algorithm have high polygon coun
 We added an option to allow controlling the tessellation level of the mesh in case the mesh has too many polygons. If checked, this option will apply a tessellation modifier on the mesh to reduce the number of polygons in the mesh. To contro the tessellation, you can select the tessellation factor from the __Factor__ slider. The acceptable range of this parameter is 0.99 and 0.1. 
 
 <p align="center">
-  <img src="images/modules/meshes/decimation_comparison.jpeg" width=600>
+  <img src="images/meshes/decimation_comparison.jpeg" width=600>
 </p>
 
 
@@ -98,7 +98,7 @@ FULL_VIEW_FRAME_RESOLUTION=4000
 Before rendering the reconstructed mesh into an image, the three-dimensional bounding box (width, height and depth) of the mesh is automatically computed and the resolution of the image is defined based on _1) the bounding box of the mesh_ and _2) the rendering view_. For example if the bounding box of the mesh is 100 x 200 x 300 and a front view is rendered, then the resolution of the image will be set automatically set to 100 x 200. If the side view of the mesh is rendered, then the resolution of the image will be set to 200 x 300 and finally if the top view is rendered, then the resolution of the image will be set to 300 x 100. If the user wants to render an image to scale, then option __To Scale__ must be selected. In this case, each pixel will correspond in the image to 1 micron, and the resolution of the image is limited to the dimensions of the morphology. To render higher resolution images, however to scale, we have addedd support to scale the resolution of the image using a scale factor that is defined by the user. When the user select the __To Scale__ option, the __Scale Factor__ slider appears below to give the user the control to select the most approriate scale factor that fits the objective ultimate objectives of the image. By default, the scale factor is set to 1. Note that increasing the scale factor will make the rendering process taking longer _O(NXM)_. A convenient range for the scale factor is 3-5.
 
 <p align="center">
-  <img src="images/modules/rendering/scale_factors.jpeg" width=800><br />
+  <img src="images/panels/rendering/scale_factors.jpeg" width=800><br />
   <figcaption><center>Rendering the same mesh __to scale__ with multiple scale factors. From left to right: 1.0, 2.0, 4.0 and 8.0. Users can easily overlay a correct scale bar on top of the image. 
   </figcaption>
 </p>
@@ -112,7 +112,7 @@ Users can render the following camera views of the morphology:
 + Top 
 
 <p align="center">
-  <img src="images/modules/meshes/rendering.jpeg" width=600>
+  <img src="images/meshes/rendering.jpeg" width=600>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -126,7 +126,7 @@ CAMERA_VIEW=front
 _VessMorphoVis_ can render __360__ sequences for the reconstructed vascular meshes. 
 
 <p align="center">
-  <img src="images/modules/meshes/360.gif" width=400><br />
+  <img src="images/meshes/360.gif" width=400><br />
   <figcaption><center>
   A 360 sequence of a pyramidal neuron mesh.
   </figcaption>
