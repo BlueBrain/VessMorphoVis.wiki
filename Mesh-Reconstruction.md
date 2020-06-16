@@ -31,6 +31,11 @@ The current version of _VessMorphoVis_ implements the following meshing algorith
 ## Piecewise Watertight Meshing
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.
 
+<p align="center">
+  <img src="images/modules/meshes/piecewise-meshing.jpeg" width=600>
+  <br \>
+  <figcaption><center>A vascular mesh created with the piecewise-watertight-based meshing algorithm.</figcaption>
+</p>
 
 ## MetaBalls Meshing 
 In general, __Meta objects__ are implicit surfaces, meaning that they are not explicitly defined by vertices (as meshes are) or control points (as surfaces are): they exist procedurally. 
@@ -38,14 +43,9 @@ The fundamental feature that makes meta objects significant is their ability to 
 This algorithm is capable of handling highly complex branching scenarios avoiding to create intersecting geometry that is common in other meshing algorithms, for example skinning with skin modifiers. In this algorithm, we build a meta object of the neuron morphology using meta balls and convert it to a mesh in the final stage. The resulting mesh is guaranteed to be two-manifold, but it might contain self intersections based on the meta resolution used to convert the meta object into a mesh.
 
 <p align="center">
-  <img src="images/modules/meshes/mesh_meta.jpeg" width=600>
+  <img src="images/modules/meshes/meta-balls-meshing.jpeg" width=600>
   <br \>
-  <figcaption><center>A pyramidal neuron mesh created with the metaballs-based meshing algorithm.</figcaption>
-</p>
-
-<p align="center">
-  <img src="images/modules/meshes/mesh_meta_balls.jpeg" width=700>
-  <figcaption><center>An interneuron mesh created with the metaballs-based meshing algorithm.</figcaption>
+  <figcaption><center>A vascular mesh created with the meta-balls-based meshing algorithm.</figcaption>
 </p>
 
 Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
@@ -112,7 +112,7 @@ Users can render the following camera views of the morphology:
 + Top 
 
 <p align="center">
-  <img src="images/modules/morphology/views.jpeg" width=600>
+  <img src="images/modules/meshes/rendering.jpeg" width=600>
 </p>
 
 This option can be set in the configuration file as follows:
@@ -138,7 +138,6 @@ This option can be set in the configuration file as follows:
 # Use ['yes' or 'no']
 RENDER_NEURON_MORPHOLOGY_360=yes
 ```
-
 
 ## Mesh Export Options 
 Users can exploit the native support of Blender to export meshes into different file formats. But since we assumed that end users might not have any Blender experience, we have added explicit support to allow them exporitng the reconstructed meshes into the following common file formats:
