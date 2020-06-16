@@ -42,34 +42,20 @@ This algorithm is capable of handling highly complex branching scenarios avoidin
   <figcaption><center>A vascular mesh created with the meta-balls-based meshing algorithm.</figcaption>
 </p>
 
-Further details about this meshing technique is available in this [page](https://github.com/BlueBrain/NeuroMorphoVis/wiki/MetaBalls-Meshing).
-
 This technique can be set in the configuration file as follows:
 ```python
 # Meshing technique
 MESHING_TECHNIQUE=meta-balls
 ```
 
-Normally, meshes created with the __MetaBalls__ algorithm have high polygon counts and bumpy effects. Therefore, it is advisable to use the tessellation option to reduce the number of polygons in the final mesh and remove these bumps. This is shown in the following comparison.
-
-<p align="center">
-  <img src="images/meshes/meta_original.jpeg" width=700>
-  <img src="images/meshes/meta_simplified.jpeg" width=700><br />
-  <figcaption><center>A mesh reconstructed with the MetaBalls algorithm (top) is decimated with a tessellation factor of 0.1 to reduce the number of polygons in the mesh and remove the bumpy artifacts (bottom).
-  </figcaption>
-</p>
-
+Normally, meshes created with the __MetaBalls__ algorithm have high polygon counts and bumpy effects. Therefore, it is advisable to use the tessellation option to reduce the number of polygons in the final mesh and remove these bumps.
 
 ## Tessellation 
 We added an option to allow controlling the tessellation level of the mesh in case the mesh has too many polygons. If checked, this option will apply a tessellation modifier on the mesh to reduce the number of polygons in the mesh. To contro the tessellation, you can select the tessellation factor from the __Factor__ slider. The acceptable range of this parameter is 0.99 and 0.1. 
 
 <p align="center">
-  <img src="images/meshes/decimation_comparison.jpeg" width=600>
+  <img src="images/meshes/tessellation.jpeg" width=600>
 </p>
-
-
-# Colors and Materials Options 
-
 
 ## Rendering Resolution
 _VessMorphoVis_ has support to set the resolution of the rendered images either to a _fixed_ resolution or based on the _dimensions of the morphology skeleton_. The later option is mandatory for images required for scientific articles. It allows users to render images _to scale_ and overlay a scale bar on the top of the image. 
@@ -85,7 +71,7 @@ RENDER_TO_SCALE=no
 
 
 # Frame resolution, only used if RENDER_TO_SCALE is set to no 
-FULL_VIEW_FRAME_RESOLUTION=4000
+FRAME_RESOLUTION=4000
 ```
 
 ### To Scale 
@@ -96,6 +82,16 @@ Before rendering the reconstructed mesh into an image, the three-dimensional bou
   <figcaption><center>Rendering the same vascular mesh to scale with multiple scale factors. From left to right: 1.0, 2.0, 4.0 and 8.0. Users can easily overlay a correct scale bar on top of the image. 
   </figcaption>
 </p>
+
+This option can be set in the configuration file as follows:
+```python 
+# Renders a frame to scale 
+RENDER_TO_SCALE=yes
+
+
+# Frame resolution scale factor, only used if RENDER_TO_SCALE is set to yes 
+RESOLUTION_SCALE_FACTOR=4000
+```
 
 
 ## Camera View 
@@ -130,7 +126,7 @@ This option can be set in the configuration file as follows:
 ```python
 # Render a 360 sequence of the mesh, default 'no'.
 # Use ['yes' or 'no']
-RENDER_NEURON_MORPHOLOGY_360=yes
+RENDER_MESH_360=yes
 ```
 
 ## Mesh Export Options 
