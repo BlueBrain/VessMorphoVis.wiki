@@ -10,11 +10,11 @@ When all the meshing parameters are set, a neuronal mesh can be reconstructed by
 
 ## User Interface 
 <p align="center">
-  <img src="images/panels//mesh-panel.png" width=800>
+  <img src="images/panels/mesh-panel.png" width=800>
 </p>
 
 <p align="center">
-  <img src="images/panels//mesh-panel-open.png" width=400>
+  <img src="images/panels/mesh-panel-open.png" width=400>
 </p>
 
 # Reconstruction Methods
@@ -32,7 +32,7 @@ The current version of _VessMorphoVis_ implements the following meshing algorith
 The piecewise wateright meshing is proposed by [Abdellah et al, 2017](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1788-4). This method reconstructs a single mesh object that is composed of a set of watertight meshes, each corresponding to an individual component in the original morphology skeleton. For example, breadth-first traversal is used to connect and construct primary sections along each arbor in the form of tubes. These tubes are converted into watertight meshes that by definition have non-manifold edges or vertices. The grouping of the reconstructed meshes results in the final mesh object that is not watertight per se, but rather piecewise-watertight.
 
 <p align="center">
-  <img src="images/panels/meshes/piecewise-meshing.jpeg" width=600>
+  <img src="images/meshes/piecewise-meshing.jpeg" width=600>
   <br \>
   <figcaption><center>A vascular mesh created with the piecewise-watertight-based meshing algorithm.</figcaption>
 </p>
@@ -43,7 +43,7 @@ The fundamental feature that makes meta objects significant is their ability to 
 This algorithm is capable of handling highly complex branching scenarios avoiding to create intersecting geometry that is common in other meshing algorithms, for example skinning with skin modifiers. In this algorithm, we build a meta object of the neuron morphology using meta balls and convert it to a mesh in the final stage. The resulting mesh is guaranteed to be two-manifold, but it might contain self intersections based on the meta resolution used to convert the meta object into a mesh.
 
 <p align="center">
-  <img src="images/panels/meshes/meta-balls-meshing.jpeg" width=600>
+  <img src="images/meshes/meta-balls-meshing.jpeg" width=600>
   <br \>
   <figcaption><center>A vascular mesh created with the meta-balls-based meshing algorithm.</figcaption>
 </p>
