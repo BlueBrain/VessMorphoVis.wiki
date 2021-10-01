@@ -29,16 +29,18 @@ in (E) and (H) respectively.
 
 _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
 
+## Color Coding Schemes for Sections 
+
 + __Default (Single Color)__
-+ __Disconnected Segments__ 
-+ __Connected Sections__ 
-+ __Articulated Sections__
-+ __Progressive__ 
-+ __Samples__ 
-+ __Dendrogram__  
++ __Alternate Coloring__ 
++ __Short Sections__
++ __Section Length__
++ __Section Surface Area__
++ __Section Volume__
++ __Number of Samples__
++ __Section Index__
 
-
-## Default Coloring 
+### Default Coloring 
 
 <p align="center">
   <img src="images/morphology/sections/default-coloring.png" width=250><br \>
@@ -47,7 +49,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Alternate Coloring  
+### Alternate Coloring  
 
 <p align="center">
   <img src="images/morphology/sections/alternate-colors.png" width=250><br \>
@@ -56,7 +58,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Short Sections 
+### Short Sections 
 
 <p align="center">
   <img src="images/morphology/sections/short-sections.png" width=250><br \>
@@ -65,7 +67,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Color-coding based on Section Length
+### Color-coding based on Section Length
 
 <p align="center">
   <img src="images/morphology/sections/section-length.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
@@ -75,7 +77,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Color-coding based on Section Surface Area
+### Color-coding based on Section Surface Area
 
 <p align="center">
   <img src="images/morphology/sections/section-surface-are.png" width=250><br \>
@@ -84,7 +86,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Color-coding based on Section Volume 
+### Color-coding based on Section Volume 
 
 <p align="center">
   <img src="images/morphology/sections/section-volume.png" width=250><br \>
@@ -93,7 +95,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Color-coding based on Number of Samples in the Section
+### Color-coding based on Number of Samples in the Section
 
 <p align="center">
   <img src="images/morphology/sections/section-number-samples.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
@@ -103,7 +105,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-## Color-coding based on Section Index
+### Color-coding based on Section Index
 
 <p align="center">
   <img src="images/morphology/sections/section-index.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
