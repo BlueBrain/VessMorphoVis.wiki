@@ -144,7 +144,7 @@ in (E) and (H) respectively.
 ### Color-coding based on Segment Length 
 
 <p align="center">
-  <img src="images/morphology/segments/alternate-coloring.png" width=250><br \>
+  <img src="images/morphology/segments/segment-length.png" width=250><br \>
   <figcaption>
   Color-coding the segments of a sample morphology skeleton based on the length of the segment in the morphology. 
   </figcaption>
