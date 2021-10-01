@@ -39,16 +39,16 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 
 
 <p align="center">
-  <img src="images/morphology/sections/default-coloring.png" width=400><br \>
+  <img src="images/morphology/sections/default-coloring.png" width=250><br \>
   <figcaption>
   The default coloring scheme (Default or Single Color) applied to a sample morphology. 
   </figcaption>
 </p>
 
 <p align="center">
-  <img src="images/morphology/sections/alternate-colors.png" width=400><br \>
+  <img src="images/morphology/sections/alternate-colors.png" width=250><br \>
   <figcaption>
-  The default coloring scheme (Default or Single Color) applied to a sample morphology. 
+  The alternating coloring scheme (Alternating Colors Color) applied to a sample morphology to easily visualize the different sections in the morphology. 
   </figcaption>
 </p>
 
