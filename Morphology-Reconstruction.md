@@ -114,6 +114,25 @@ in (E) and (H) respectively.
 </p>
 
 
+## Color Coding Schemes for Sections
+
++ __Default (Single Color)__
++ __Alternate Coloring__ 
++ __Segment Length__
++ __Segment Surface Area__
++ __Segment Volume__
++ __Segment Index__
+
+
+### Color-coding based on Segment Index
+
+<p align="center">
+  <img src="images/morphology/segments/segment-index.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="images/morphology/sections/segment-index-color-map.png" width=275><br \>
+  <figcaption>
+  Color-coding the segments of a sample morphology skeleton based on the number of indices of the segments in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
+  </figcaption>
+</p>
 --- 
 
 # Navigation 
