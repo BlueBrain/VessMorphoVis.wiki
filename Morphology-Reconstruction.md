@@ -63,9 +63,40 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   <img src="images/morphology/sections/section-length.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
   <img src="images/morphology/sections/section-length-color-map.png" width=275><br \>
   <figcaption>
-  Color-coding the sections of a sample morphology skeleton based on the length of each section in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
+  Color-coding the sections of a sample morphology skeleton based on the length of the sections in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
   </figcaption>
 </p>
+
+<p align="center">
+  <img src="images/morphology/sections/section-surface-area.png" width=250><br \>
+  <figcaption>
+  Color-coding the sections of a sample morphology skeleton based on the surface area of the section in the morphology.
+  </figcaption>
+</p>
+
+<p align="center">
+  <img src="images/morphology/sections/section-volume.png" width=250><br \>
+  <figcaption>
+  Color-coding the sections of a sample morphology skeleton based on the volume of the section in the morphology.
+  </figcaption>
+</p>
+
+<p align="center">
+  <img src="images/morphology/sections/section-number-samples.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="images/morphology/sections/section-number-samples-color-map.png" width=275><br \>
+  <figcaption>
+  Color-coding the sections of a sample morphology skeleton based on the number of samples of the sections in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
+  </figcaption>
+</p>
+
+<p align="center">
+  <img src="images/morphology/sections/section-index.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="images/morphology/sections/section-index-color-map.png" width=275><br \>
+  <figcaption>
+  Color-coding the sections of a sample morphology skeleton based on the number of indices of the sections in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
+  </figcaption>
+</p>
+
 
 --- 
 
