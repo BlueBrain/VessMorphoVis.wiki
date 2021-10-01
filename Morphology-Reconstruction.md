@@ -38,6 +38,8 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 + __Dendrogram__  
 
 
+### Default Coloring 
+
 <p align="center">
   <img src="images/morphology/sections/default-coloring.png" width=250><br \>
   <figcaption>
@@ -45,12 +47,16 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
+### Alternate Coloring  
+
 <p align="center">
   <img src="images/morphology/sections/alternate-colors.png" width=250><br \>
   <figcaption>
   The alternating coloring scheme (Alternating Colors) applied to a sample morphology to easily visualize the different sections in the morphology. 
   </figcaption>
 </p>
+
+# Short Sections 
 
 <p align="center">
   <img src="images/morphology/sections/short-sections.png" width=250><br \>
