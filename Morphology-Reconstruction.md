@@ -141,6 +141,33 @@ in (E) and (H) respectively.
   </figcaption>
 </p>
 
+### Color-coding based on Segment Length 
+
+<p align="center">
+  <img src="images/morphology/segments/alternate-coloring.png" width=250><br \>
+  <figcaption>
+  Color-coding the segments of a sample morphology skeleton based on the length of the segment in the morphology. 
+  </figcaption>
+</p>
+
+### Color-coding based on Segment Surface Area 
+
+<p align="center">
+  <img src="images/morphology/segments/segment-surface-area.png" width=250><br \>
+  <figcaption>
+  Color-coding the segments of a sample morphology skeleton based on the surface area of the segment in the morphology. 
+  </figcaption>
+</p>
+
+### Color-coding based on Segment Volume 
+
+<p align="center">
+  <img src="images/morphology/segments/segment-volume.png" width=250><br \>
+  <figcaption>
+  Color-coding the segments of a sample morphology skeleton based on the volume of the segment in the morphology. 
+  </figcaption>
+</p>
+
 ### Color-coding based on Segment Index
 
 <p align="center">
