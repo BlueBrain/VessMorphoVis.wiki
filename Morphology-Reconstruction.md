@@ -60,7 +60,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 </p>
 
 <p align="center">
-  <img src="images/morphology/sections/section-length.png" width=250>   
+  <img src="images/morphology/sections/section-length.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
   <img src="images/morphology/sections/section-length-color-map.png" width=275><br \>
   <figcaption>
   Color-coding the sections of a sample morphology skeleton based on the length of each section in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
