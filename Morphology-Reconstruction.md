@@ -41,17 +41,23 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 <p align="center">
   <img src="images/morphology/sections/default-coloring.png" width=250><br \>
   <figcaption>
-  The default coloring scheme (Default or Single Color) applied to a sample morphology. 
+  The default coloring scheme (Default) applied to a sample morphology. 
   </figcaption>
 </p>
 
 <p align="center">
   <img src="images/morphology/sections/alternate-colors.png" width=250><br \>
   <figcaption>
-  The alternating coloring scheme (Alternating Colors Color) applied to a sample morphology to easily visualize the different sections in the morphology. 
+  The alternating coloring scheme (Alternating Colors) applied to a sample morphology to easily visualize the different sections in the morphology. 
   </figcaption>
 </p>
 
+<p align="center">
+  <img src="images/morphology/sections/short-sections.png" width=250><br \>
+  <figcaption>
+  The short sections coloring scheme (Short Sections) applied to a sample morphology to visualize the short sections in the morphology in a different colors to be able to easily spot them. A short sections is defined to be a section where its length is shorter than the sum of the radii of its two terminal samples.  
+  </figcaption>
+</p>
 
 --- 
 
