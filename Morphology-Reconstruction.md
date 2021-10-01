@@ -25,9 +25,7 @@ in (E) and (H) respectively.
 </p>
 
 
-# Morphology Reconstruction Method 
-
-_NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
+# Morphology Color Coding Schemes
 
 ## Color Coding Schemes for Sections 
 
