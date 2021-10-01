@@ -3,6 +3,8 @@
 #### How to install VessMorphoVis?
 The download and installation instructions are available from this [page](https://github.com/BlueBrain/VessMorphoVis/wiki/Installation). 
 
+#### Which operating systems are supported by VessMorphoVis?
+_VessMorphoVis_ runs on any operating system that supports Blender. Therefore, it runs on Linux, macOSX and Windows. The latest version of VessMorphoVis contains a setup script to download and install all the dependency packages for Linux and macOSX. For windows, there is a .zip file that contains the entire packages including the dependencies. 
 
 ## Input / Output 
 

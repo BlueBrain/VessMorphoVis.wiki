@@ -1,4 +1,4 @@
-_VessMorphoVis_ can be executed in the background mode from the command line usign the ```vessmorphovis.py``` script. 
+_VessMorphoVis_ can be executed in the background mode from the command line using the ```vessmorphovis.py``` script. 
 
 ## Options
 
