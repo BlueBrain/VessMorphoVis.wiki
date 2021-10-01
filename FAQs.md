@@ -12,10 +12,9 @@ By default, the output directory is set to your $HOME on Linux and macOSX and yo
 --- 
 
 <p align="center">
-  <img src="images/logos/vmv-logo.png" width=500>
+  <img src="images/logos/vmv-logo.png" width=300>
 </p>
 
-
 <p align="center">
-  <img src="images/logos/epfl-logo.png" width=200>
+  <img src="images/logos/epfl-logo.png" width=150>
 </p>
