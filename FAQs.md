@@ -12,7 +12,7 @@ By default, the output directory is set to your $HOME on Linux and macOSX and yo
 --- 
 
 <p align="center">
-  <img src="images/logos/vmv-logo.png" width=300>
+  <img src="images/logos/vmv-logo.png" width=500>
 </p>
 
 <p align="center">
