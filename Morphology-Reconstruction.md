@@ -2,7 +2,7 @@
 
 # Morphology Visualization
 
-This panel gives access to the parameters of the __Morphology Visualization Toolbox__. Note that visualization and reconstruction are used interchangebly in this context, where we draw a three-dimensional tubular skeleton from a morphology file that was originally segmented from an optical microscopy stack. The segmentation task could be implemented manually relying on a highly skilled operator or using semi-automated reconstruction methods. Unfortunately, and till now, fully automated segmentation method are not yet available.  
+This panel gives access to the parameters of the __Morphology Visualization Toolbox__. Note that visualization and reconstruction are used interchangebly in this context, where we draw a three-dimensional tubular skeleton from a morphology file that was originally segmented from an optical microscopy stack. The segmentation task could be implemented manually relying on a highly skilled operator or using semi-automated reconstruction methods. Unfortunately, and till now, fully automated segmentation methods are not yet available.  
 
 # Morphology Reconstruction Method 
 
