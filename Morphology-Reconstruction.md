@@ -123,6 +123,14 @@ in (E) and (H) respectively.
 + __Segment Volume__
 + __Segment Index__
 
+## Default Coloring 
+
+<p align="center">
+  <img src="images/morphology/segments/default-coloring.png" width=250><br \>
+  <figcaption>
+  The default coloring scheme (Default) applied to a sample morphology. 
+  </figcaption>
+</p>
 
 ### Color-coding based on Segment Index
 
@@ -133,6 +141,7 @@ in (E) and (H) respectively.
   Color-coding the segments of a sample morphology skeleton based on the number of indices of the segments in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
   </figcaption>
 </p>
+
 --- 
 
 # Navigation 
