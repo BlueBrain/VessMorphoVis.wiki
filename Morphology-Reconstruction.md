@@ -24,6 +24,28 @@ in (E) and (H) respectively.
   </figcaption>
 </p>
 
+
+# Morphology Reconstruction Method 
+
+_NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
+
++ __Default (Single Color)__
++ __Disconnected Segments__ 
++ __Connected Sections__ 
++ __Articulated Sections__
++ __Progressive__ 
++ __Samples__ 
++ __Dendrogram__  
+
+
+<p align="center">
+  <img src="images/morphology/sections/default-coloring.png" width=800><br \>
+  <figcaption>
+  The default coloring scheme (Default or Single Color) applied to a sample morphology. 
+  </figcaption>
+</p>
+
+
 --- 
 
 # Navigation 
