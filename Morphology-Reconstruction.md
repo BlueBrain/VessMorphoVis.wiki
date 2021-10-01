@@ -123,12 +123,21 @@ in (E) and (H) respectively.
 + __Segment Volume__
 + __Segment Index__
 
-## Default Coloring 
+### Default Coloring 
 
 <p align="center">
   <img src="images/morphology/segments/default-coloring.png" width=250><br \>
   <figcaption>
   The default coloring scheme (Default) applied to a sample morphology. 
+  </figcaption>
+</p>
+
+### Alternate Coloring 
+
+<p align="center">
+  <img src="images/morphology/segments/alternate-coloring.png" width=250><br \>
+  <figcaption>
+  The alternating coloring scheme (Alternating Colors) applied to a sample morphology to easily visualize the different segments in the morphology.  
   </figcaption>
 </p>
 
