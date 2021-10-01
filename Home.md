@@ -1,5 +1,9 @@
 # Introduction 
 
+<p align="center">
+  <img src="https://github.com/BlueBrain/VessMorphoVis/wiki/images/logos/vmv-logo.png" width=700>
+</p>
+
 _VessMorphoVis_ is an integrated suite of toolboxes for interactive visualization and analysis of 
 vast brain vascular networks represented by morphological graphs segmented originally from imaging 
 or microscopy stacks. Our workflow leverages the outstanding potentials of Blender, aiming to 
