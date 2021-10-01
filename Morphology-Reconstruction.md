@@ -38,7 +38,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 + __Dendrogram__  
 
 
-### Default Coloring 
+## Default Coloring 
 
 <p align="center">
   <img src="images/morphology/sections/default-coloring.png" width=250><br \>
@@ -47,7 +47,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-### Alternate Coloring  
+## Alternate Coloring  
 
 <p align="center">
   <img src="images/morphology/sections/alternate-colors.png" width=250><br \>
@@ -56,7 +56,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
-# Short Sections 
+## Short Sections 
 
 <p align="center">
   <img src="images/morphology/sections/short-sections.png" width=250><br \>
@@ -64,6 +64,8 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   The short sections coloring scheme (Short Sections) applied to a sample morphology to visualize the short sections in the morphology in a different colors to be able to easily spot them. A short sections is defined to be a section where its length is shorter than the sum of the radii of its two terminal samples.  
   </figcaption>
 </p>
+
+## Color-coding based on Section Length
 
 <p align="center">
   <img src="images/morphology/sections/section-length.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
@@ -73,12 +75,16 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
+## Color-coding based on Section Surface Area
+
 <p align="center">
   <img src="images/morphology/sections/section-surface-are.png" width=250><br \>
   <figcaption>
   Color-coding the sections of a sample morphology skeleton based on the surface area of the section in the morphology.
   </figcaption>
 </p>
+
+## Color-coding based on Section Volume 
 
 <p align="center">
   <img src="images/morphology/sections/section-volume.png" width=250><br \>
@@ -87,6 +93,8 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   </figcaption>
 </p>
 
+## Color-coding based on Number of Samples in the Section
+
 <p align="center">
   <img src="images/morphology/sections/section-number-samples.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
   <img src="images/morphology/sections/section-number-samples-color-map.png" width=275><br \>
@@ -94,6 +102,8 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
   Color-coding the sections of a sample morphology skeleton based on the number of samples of the sections in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
   </figcaption>
 </p>
+
+## Color-coding based on Section Index
 
 <p align="center">
   <img src="images/morphology/sections/section-index.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
