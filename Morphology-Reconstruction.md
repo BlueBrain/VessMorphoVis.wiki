@@ -68,7 +68,7 @@ _NeuroMorphoVis_ has support to reconstruct (or draw) neuronal morphologies usin
 </p>
 
 <p align="center">
-  <img src="images/morphology/sections/section-surface-area.png" width=250><br \>
+  <img src="images/morphology/sections/section-surface-are.png" width=250><br \>
   <figcaption>
   Color-coding the sections of a sample morphology skeleton based on the surface area of the section in the morphology.
   </figcaption>
