@@ -5,10 +5,10 @@
 </p>
 
 _VessMorphoVis_ is an integrated suite of toolboxes for interactive visualization and analysis of 
-vast brain vascular networks represented by morphological graphs segmented originally from imaging 
-or microscopy stacks. Our workflow leverages the outstanding potentials of Blender, aiming to 
+large brain vascular networks represented by morphological graphs segmented from imaging 
+or microscopy stacks. The workflow leverages the outstanding potentials of Blender, aiming to 
 establish an integrated, extensible and domain-specific framework capable of interactive 
-visualization, analysis, repair, high-fidelity meshing and high-quality rendering of vascular 
+visualization, analysis, high fidelity meshing and high quality rendering of vascular 
 morphologies.
 
 <p align="center">
