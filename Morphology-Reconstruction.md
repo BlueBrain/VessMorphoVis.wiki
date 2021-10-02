@@ -177,10 +177,13 @@ in (E) and (H) respectively.
 </p>
 
 
+<p align="center">
 |      x       |        y                                                  |
 |------------- |----------------------------------------------------------|
 |  ColorMap 1  | <img src="images/morphology/segments/segment-volume.png" width=50> |
 |  ColorMap 2  | <img src="images/morphology/segments/segment-volume.png" width=50> |
+
+</p>
 
 --- 
 
