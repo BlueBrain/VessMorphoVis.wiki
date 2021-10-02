@@ -177,13 +177,11 @@ in (E) and (H) respectively.
 </p>
 
 
-<p align="center">
 |      x       |        y                                                  |
 |------------- |----------------------------------------------------------|
-|  ColorMap 1  | <img src="images/morphology/segments/segment-volume.png" width=50> |
-|  ColorMap 2  | <img src="images/morphology/segments/segment-volume.png" width=50> |
+|  GNU Plot  | <img src="images/morphology/colormaps/cm-gnu-plot.png" width=50> |
+|  GNU Plot 2  | <img src="images/morphology/colormaps/cm-gnu-plot-2.png" width=50> |
 
-</p>
 
 --- 
 
