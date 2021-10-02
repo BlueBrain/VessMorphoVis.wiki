@@ -4,14 +4,12 @@
 
 This panel gives access to the parameters of the __Morphology Visualization Toolbox__. Note that visualization and reconstruction are used interchangebly in this context, where we draw a three-dimensional tubular skeleton from a morphology file that was originally segmented from an optical microscopy stack. The segmentation task could be implemented manually relying on a highly skilled operator or using semi-automated reconstruction methods. Unfortunately, and till now, fully automated segmentation methods are not yet available.  
 
-# Morphology Reconstruction Method 
+# Morphology Visualization Method 
 
 _VessMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
 
-+ __Disconnected Sections__
-+ __Disconnected Segments__ 
-+ __Connected Sections__ 
-+ __Progressive__ 
++ __Sections__
++ __Segments__
 + __Samples__ 
 
 <p align="center">
@@ -114,7 +112,7 @@ in (E) and (H) respectively.
 </p>
 
 
-## Color Coding Schemes for Sections
+## Color Coding Schemes for Segments
 
 + __Default (Single Color)__
 + __Alternate Coloring__ 
@@ -177,6 +175,14 @@ in (E) and (H) respectively.
   Color-coding the segments of a sample morphology skeleton based on the number of indices of the segments in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
   </figcaption>
 </p>
+
+
+|   |   |
+|---|---|
+|  ColorMap 1 |  <p align="center">
+  <img src="images/morphology/segments/segment-volume.png" width=250></p> |
+|  ColorMap 2 |  <p align="center">
+  <img src="images/morphology/segments/segment-volume.png" width=250></p> |
 
 --- 
 
