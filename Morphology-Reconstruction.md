@@ -176,13 +176,10 @@ in (E) and (H) respectively.
   </figcaption>
 </p>
 
-<center>
-|      x       |        y                                                  |
-|------------- |----------------------------------------------------------|
-|  GNU Plot  | <img src="images/morphology/colormaps/cm-gnu-plot.png" width=50> |
-|  GNU Plot 2  | <img src="images/morphology/colormaps/cm-gnu-plot-2.png" width=50> |
 
-</center>
+ <img src="images/morphology/colormaps/cm-gnu-plot.png" width=100>
+ <img src="images/morphology/colormaps/cm-gnu-plot-2.png" width=100> 
+
 
 --- 
 
