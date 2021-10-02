@@ -179,6 +179,23 @@ in (E) and (H) respectively.
 
  <img src="images/morphology/colormaps/cm-gnu-plot.png" width=100>
  <img src="images/morphology/colormaps/cm-gnu-plot-2.png" width=100> 
+ <img src="images/morphology/colormaps/cm-rainbow.png" width=100> 
+ <img src="images/morphology/colormaps/cm-jet.png" width=100><br \>
+
+<img src="images/morphology/colormaps/cm-turbo.png" width=100>
+ <img src="images/morphology/colormaps/cm-magma.png" width=100> 
+ <img src="images/morphology/colormaps/cm-viridis.png" width=100> 
+ <img src="images/morphology/colormaps/cm-plasma.png" width=100><br \>
+
+ <img src="images/morphology/colormaps/cm-blues.png" width=100>
+ <img src="images/morphology/colormaps/cm-reds.png" width=100> 
+ <img src="images/morphology/colormaps/cm-greens.png" width=100> 
+ <img src="images/morphology/colormaps/cm-spectral.png" width=100><br \>
+
+ <img src="images/morphology/colormaps/cm-terrain.png" width=100>
+ <img src="images/morphology/colormaps/cm-tab-10.png" width=100> 
+ <img src="images/morphology/colormaps/cm-dark-2.png" width=100> 
+ <img src="images/morphology/colormaps/cm-gray-scale.png" width=100><br \>
 
 
 --- 
