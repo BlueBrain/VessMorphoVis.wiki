@@ -177,6 +177,7 @@ in (E) and (H) respectively.
 </p>
 
 
+<p align="center">
  <img src="images/morphology/colormaps/cm-gnu-plot.png" width=100>
  <img src="images/morphology/colormaps/cm-gnu-plot-2.png" width=100> 
  <img src="images/morphology/colormaps/cm-rainbow.png" width=100> 
@@ -196,7 +197,7 @@ in (E) and (H) respectively.
  <img src="images/morphology/colormaps/cm-tab-10.png" width=100> 
  <img src="images/morphology/colormaps/cm-dark-2.png" width=100> 
  <img src="images/morphology/colormaps/cm-gray-scale.png" width=100><br \>
-
+</p>
 
 --- 
 
