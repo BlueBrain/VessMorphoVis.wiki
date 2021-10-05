@@ -219,6 +219,28 @@ If this mode is selected, the morphology will be drawn as a set of spheres, wher
 </p>
 
 
+## Color Maps
+
+The current version of __vessMorphoVis__ supports 16 different colormaps and their inverted ones including the following ones:
+
++ GNU Plot 
++ Gnu Plot 2 
++ Rainbow 
++ Jet 
++ Turbo
++ Magma 
++ Virvidis
++ Plasma
++ Blues
++ Reds
++ Greens 
++ Spectral 
++ Terrain 
++ Tab 10
++ Dark 2 
++ Gray Scale
+
+These colormaps are derived from ```matplotlib```.  
 
 <p align="center">
  <img src="images/morphology/colormaps/cm-gnu-plot.png" width=150>
