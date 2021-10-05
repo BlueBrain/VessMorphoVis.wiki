@@ -4,13 +4,7 @@
 
 This panel gives access to the parameters of the __Morphology Visualization Toolbox__. Note that visualization and reconstruction are used interchangebly in this context, where we draw a three-dimensional tubular skeleton from a morphology file that was originally segmented from an optical microscopy stack. The segmentation task could be implemented manually relying on a highly skilled operator or using semi-automated reconstruction methods. Unfortunately, and till now, fully automated segmentation methods are not yet available.  
 
-# Morphology Visualization Method 
-
-_VessMorphoVis_ has support to reconstruct (or draw) neuronal morphologies using various methods including: 
-
-+ __Sections__
-+ __Segments__
-+ __Samples__ 
+# Morphology Visualization Methods 
 
 <p align="center">
   <img src="images/morphology/vasculature-skeleton-styles-1.jpeg" width=800><br \>
@@ -21,6 +15,28 @@ The morphology is visualized as a disconnected set of segments and sections usin
 in (E) and (H) respectively. 
   </figcaption>
 </p>
+
+
+The current version of _VessMorphoVis_ has support to reconstruct (or draw) vascular morphologies using there principal methods: 
+
++ __Sections__
++ __Segments__
++ __Samples__ 
+
+## Drawing Morphology using Sections 
+If this mode is selected, the morphology will be drawn as a set of sections, or strands, where every section is visually represented by a polyline composed of multiple vertices and interpolated with a circular cross section using a bevel object. 
+
+<p align="center">
+  <img src="images/morphology/sections.png" width=250><br\>
+  <figcaption>
+  Drawing the morphology as a set of individual sections, where each section is represented by a polyline.   
+  </figcaption>
+</p>
+
+## Drawing Morphology using Segments 
+
+## Drawing Morphology using Samples 
+
 
 
 # Morphology Color Coding Schemes
