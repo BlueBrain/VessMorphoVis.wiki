@@ -151,6 +151,7 @@ If this mode is selected, the morphology will be drawn as a set of spheres, wher
 + __Segment Surface Area__
 + __Segment Volume__
 + __Segment Index__
++ __Segment Alignment__
 
 ### Default Coloring 
 
@@ -206,6 +207,17 @@ If this mode is selected, the morphology will be drawn as a set of spheres, wher
   Color-coding the segments of a sample morphology skeleton based on the number of indices of the segments in the morphology. Note that the colormap is drawn as a linear list of colors and the range of each element in the colormap.
   </figcaption>
 </p>
+
+### Color-coding based on Segment Alignment with respect to XYZ coordinates
+
+<p align="center">
+  <img src="images/morphology/segments/alignment.png" width=250> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;
+  <img src="images/morphology/segments/alignment-color-map.png" width=275><br \>
+  <figcaption>
+  Color-coding the segments of a sample morphology skeleton based on their alignment with respect to the XYZ coordinates.
+  </figcaption>
+</p>
+
 
 
 <p align="center">
