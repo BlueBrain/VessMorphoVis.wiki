@@ -33,10 +33,25 @@ If this mode is selected, the morphology will be drawn as a set of sections, or 
   </figcaption>
 </p>
 
-## Drawing Morphology using Segments 
+## Drawing Morphology using Segments
+If this mode is selected, the morphology will be drawn as a set of segments, where each segment is composed of two points (or vertices). This visualization method is helping when we need to analyze and verify the structure of a section, for instance to visualize its sampling rate or overlapping segments.  
+
+<p align="center">
+  <img src="images/morphology/segments.png" width=250><br\>
+  <figcaption>
+  Drawing the morphology as a set of individual segments, where each segment is composed of two points or vertices.   
+  </figcaption>
+</p>
 
 ## Drawing Morphology using Samples 
+If this mode is selected, the morphology will be drawn as a set of spheres, where each sphere represents one sample or vertex in the morphology. Note that this method is only used to visualize the distribution of the samples in the morpholgy. However, it cannot be used for large datasets. 
 
+<p align="center">
+  <img src="images/morphology/samples.png" width=250><br\>
+  <figcaption>
+  Drawing the morphology as a set of individual samples (or vertices), where each sample is represented by a sphere.   
+  </figcaption>
+</p>
 
 
 # Morphology Color Coding Schemes
