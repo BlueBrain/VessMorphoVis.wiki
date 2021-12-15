@@ -11,10 +11,12 @@ The VMV file header contains information about the file content. The header sect
 
 An example header section is as follows:
 
-`$PARAM_BEGIN`
-`NUM_VERTS	3514`
-`NUM_STRANDS	109`
-`RADIUS_SIMULATION_TIME_STEPS	100`
-`$PARAM_END`
+`
+$PARAM_BEGIN
+NUM_VERTS	3514
+NUM_STRANDS	109
+RADIUS_SIMULATION_TIME_STEPS	100
+$PARAM_END
+`
 
  
