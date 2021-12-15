@@ -22,5 +22,41 @@ $PARAM_END
 ```
 
 ## Vertice Section 
-The vertices section defines the list of all vertices in the morphology. The vertices listed in this list have unique IDs, nevertheless, terminal vertices at the end of every strand or section are duplicated.   
+The vertices section defines the list of all vertices in the morphology. The vertices listed in this list have unique indices, nevertheless, terminal vertices at the end of every strand or section are duplicated.
+
+Every item in the list is composed of 5 items: These items are arranged in the following order: 
+1. Vertex unique index 
+2. Vertex X-coordinate 
+3. Vertex Y-coordinate
+4. Vertex Z-coordinate 
+5. Vertex radius
+
+The vertices section is defined between the $VERT_LIST_BEGIN and $VERT_LIST_END keywords. An example of the vertices section is as follows:
+
+```
+$VERT_LIST_BEGIN
+1	95.17	-102.30	100.44	0.93
+2	93.93	-99.82	99.82	0.93
+3	91.76	-96.10	100.44	1.24
+4	89.28	-93.00	101.06	1.24
+5	87.42	-90.52	100.44	1.24
+6	88.04	-88.66	101.06	1.24
+7	88.04	-88.04	100.44	1.24
+8	87.73	-87.42	99.82	1.55
+9	89.59	-86.18	100.44	1.12
+10	91.14	-85.25	99.20	0.93
+11	93.00	-85.25	97.96	0.93
+12	94.24	-85.56	96.72	0.62
+13	90.83	-86.80	96.10	0.31
+14	90.83	-88.04	95.48	0.31
+15	90.83	-91.76	94.24	0.31
+16	91.14	-92.07	93.00	0.31
+17	96.10	-92.07	92.38	0.31
+18	96.41	-92.38	90.52	0.31
+19	95.48	-90.52	89.90	0.62
+20	96.10	-92.38	88.66	0.62
+21	96.41	-94.24	87.42	0.93
+22	98.27	-94.86	86.18	0.93
+$VERT_LIST_END
+```
  
