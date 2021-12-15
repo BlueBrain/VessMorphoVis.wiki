@@ -21,4 +21,6 @@ PRESSURE_SIMULATION_TIME_STEPS  300
 $PARAM_END
 ```
 
+## Vertice Section 
+The vertices section defines the list of all vertices in the morphology. The vertices listed in this list have unique IDs, nevertheless, terminal vertices at the end of every strand or section are duplicated.   
  
