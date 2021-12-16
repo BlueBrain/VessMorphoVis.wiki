@@ -3,7 +3,7 @@
 VessMorphoVis can read two file formats: the open source **VMV** format and the BBP-specific **H5** format that is based on the HDF5 library. In this page, the structure of the VMV file format will be detailed.  
 
 <p align="center">
-  <img src="images/morphology/morphology-skeleton-structure.jpeg" width=400><br \>
+  <img src="images/morphology/morphology-skeleton-structure.jpg" width=400><br \>
   <figcaption>
 An illustratuon of the structure of a vascular skeleton, showing the skeleton as a list of samples, list of segments (or edegs) and list of sections (or strands). 
   </figcaption>
