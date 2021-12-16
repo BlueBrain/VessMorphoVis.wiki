@@ -38,7 +38,7 @@ Every item in the list is composed of 5 items: These items are arranged in the f
 4. Vertex Z-coordinate 
 5. Vertex radius
 
-The vertices section is defined between the $VERT_LIST_BEGIN and $VERT_LIST_END keywords. An example of the vertices section is as follows:
+The vertices section is defined between the `$VERT_LIST_BEGIN` and `$VERT_LIST_END` keywords. An example of the vertices section is as follows:
 
 ```
 $VERT_LIST_BEGIN
@@ -68,6 +68,7 @@ $VERT_LIST_END
 ```
  
 ## Strands Section 
+The strads data is stored between the `$STRANDS_LIST_BEGIN` and `$STRANDS_LIST_END`keywords. Every line in the list represented a list of connected vertices that are defined by their unique indices. The vertices section can be used as a lookup toable to construct all the strands in the morphology. 
 
 ```
 $STRANDS_LIST_BEGIN
@@ -81,7 +82,7 @@ $STRANDS_LIST_END
 
 ## Radius Simulation Data 
 
-Radius simulation data is reported on a per-vertex basis. Therefore, the length of the radius simulation data must be equivalent to the number of vertices in the morphology. Radius simulation data are stored between the $RADIUS_SIMULATION_BEGIN and $RADIUS_SIMULATION_END keywords. Every line in this list represents variations in radii of the vertex with respect to time. The number of simulation time steps should be corresponding to the `RADIUS_SIMULATION_TIME_STEPS` that is reported in the header section, otherwise, the radius simulation data will not be read. An example of the radius simulation section is shown below.
+Radius simulation data is reported on a per-vertex basis. Therefore, the length of the radius simulation data must be equivalent to the number of vertices in the morphology. Radius simulation data are stored between the `$RADIUS_SIMULATION_BEGIN` and `$RADIUS_SIMULATION_END` keywords. Every line in this list represents variations in radii of the vertex with respect to time. The number of simulation time steps should be corresponding to the `RADIUS_SIMULATION_TIME_STEPS` that is reported in the header section, otherwise, the radius simulation data will not be read. An example of the radius simulation section is shown below.
 
 ```
 $RADIUS_SIMULATION_BEGIN
