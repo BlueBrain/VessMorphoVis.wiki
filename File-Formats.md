@@ -2,6 +2,13 @@
 
 VessMorphoVis can read two file formats: the open source **VMV** format and the BBP-specific **H5** format that is based on the HDF5 library. In this page, the structure of the VMV file format will be detailed.  
 
+<p align="center">
+  <img src="images/morphology/morphology-skeleton-structure.jpeg" width=400><br \>
+  <figcaption>
+An illustratuon of the structure of a vascular skeleton, showing the skeleton as a list of samples, list of segments (or edegs) and list of sections (or strands). 
+  </figcaption>
+</p>
+
 # VMV File Format 
 The VMV format is an ASCII file format that can encode structural and functional data in a very simple manner. Morphology structure is defined by a list of samples or vertices, and the edge connectivity is defined by a list of edges or segments. The strand connectivity is optional. 
 
