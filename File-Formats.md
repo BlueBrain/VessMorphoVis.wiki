@@ -81,6 +81,8 @@ $STRANDS_LIST_END
 
 ## Radius Simulation Data 
 
+Radius simulation data is reported on a per-vertex basis. Therefore, the length of the radius simulation data must be equivalent to the number of vertices in the morphology. Radius simulation data are stored between the $RADIUS_SIMULATION_BEGIN and $RADIUS_SIMULATION_END keywords. Every line in this list represents variations in radii of the vertex with respect to time. The number of simulation time steps should be corresponding to the `RADIUS_SIMULATION_TIME_STEPS` that is reported in the header section, otherwise, the radius simulation data will not be read. An example of the radius simulation section is shown below.
+
 ```
 $RADIUS_SIMULATION_BEGIN
 0.85 0.88 0.82 0.76 0.74 0.81 0.85 0.92 0.85 0.78 0.78 0.80 0.88 0.82 0.74 0.73 0.67 0.64 0.69 0.63 0.59 0.65 0.70 0.74 0.77 0.82 0.85 0.89 0.95 1.03 1.11 1.11 1.03 1.00 0.99 0.92 0.91 0.94 0.90 0.82 0.89 0.87 0.90 0.86 0.88 0.86 0.88 0.93 0.85 0.89 0.93 0.84 0.86 0.82 0.79 0.85 0.83 0.80 0.77 0.84 0.90 0.82 0.76 0.83 0.86 0.82 0.77 0.84 0.86 0.94 0.93 0.89 0.82 0.81 0.73 0.80 0.76 0.81 0.76 0.75 0.78 0.81 0.78 0.84 0.79 0.82 0.77 0.74 0.68 0.64 0.59 0.63 0.60 0.64 0.58 0.61 0.61 0.67 0.68 0.75 
