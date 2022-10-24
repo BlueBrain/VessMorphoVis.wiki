@@ -1,7 +1,7 @@
 ## Table of Contents 
 
 - [Prerequisites](#prerequisites)
-- [Installation Procedure using Command Line (for Linux and macOSX)](#installation-procedure-using-command-line-(for-linux-and-macosx))
+- [Installation Procedure using Command Line (for Linux and macOSX)](#installation-procedure-using-command-line-for-linux-and-macosx)
 - [Installation Procedure on Windows](#installation-procedure-on-windows)
 - [Sample Morphologies](#sample-morphologies)
 - [Navigation](#navigation)
