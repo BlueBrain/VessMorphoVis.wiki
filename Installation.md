@@ -12,7 +12,7 @@ To run the installation script, the following tools must be installed on your sy
 + [Git](https://git-scm.com/) 
 + [Python 3](https://www.python.org/download/releases/3.0/)
 
-# Installation Procedure 
+# Installation Procedure using Command Line (for Linux and macOSX)
 
 _VessMorphoVis_ can be installed on __Linux__ and __macOSX__ as follows:
 
@@ -79,6 +79,47 @@ cd VALID_DIRECTORY/blender-bluebrain
 	<img src="images/installation/script/loading.png" width=350>
 </p>
 
+# Installation Procedure on Windows 
+
+To install _VessMorphoVis_ on Windows, you need to download a portable version of Blender and a clone of the VessMorphoVis code. 
+
+## Blender 
+You can download Blender from any of the following links, depending on the version:
+
++ Version 3.3 [blender-3.3.1-windows-x64.zip](https://download.blender.org/release/Blender3.3/blender-3.3.1-windows-x64.zip)  
++ Version 3.2 [blender-3.2.2-windows-x64.zip](https://download.blender.org/release/Blender3.2/#:~:text=blender%2D3.2.2%2Dwindows%2Dx64.zip) 
++ Version 3.1 [blender-3.1.2-windows-x64.zip](https://download.blender.org/release/Blender3.1/blender-3.1.2-windows-x64.zip)  
++ Version 3.0 [blender-3.0.1-windows-x64.zip](https://download.blender.org/release/Blender3.0/blender-3.0.1-windows-x64.zip)
+
+Then you should extract this .zip archive.
+
+## VessMorphoVis
+Then, you need to download a clone of the latest release of VessMorphoVis from this [link](https://github.com/BlueBrain/VessMorphoVis/archive/refs/heads/master.zip).
+
+Then, you should extract this .zip archive. 
+
+## Adding VessMorphoVis to the addons Directory
+
+After unarchiving, copy the folder that contains the VessMorphoVis addon (must hasve an __init__.py file) into the addons directory. This addon directory is found under BLENDER_VERSION/scripts/addons, where BLENDER_VERSION should be replaced by the version of the downloaded blender (3.0, 3.1, 3.2, or 3.3). 
+
+Once added, you can execute Blender, and follow the following instructions to load the addon in Blender. 
+
+1. From the __Edit__ panel, open __Preferences__.
+<p align="center">
+	<img src="images/installation/script/preferences.png" width=600>
+</p>
+
+2. Go to the __Add-ons__ panel and load _VessMorphoVis_ from the list by checking the box: __System: VessMorphoVis__. Note that this step might takes a while to download and install all the dependencies (2-5 minutes) in case they are not installed. 
+<p align="center">
+	<img src="images/installation/script/add-ons.png" width=600>
+</p>
+
+3. Once loaded without errors, close the __Blender Pereferences__ window. 
+
+4. If you click __N__, _VessMorphoVis_ panel will appear on the right side of Blender (in Blender 2.8). In Blender 2.79 or earlier, this panel will appear on the left side of Blender. 
+<p align="center">
+	<img src="images/installation/script/loading.png" width=350>
+</p>
 
 # Sample Morphologies 
 
